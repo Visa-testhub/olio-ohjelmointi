@@ -19,7 +19,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # Create executable
 add_executable(h6a
 	h6a.cpp
-)
+	MyClass.cpp
+	MyClass.h
+ )
 
 # Link Qt Core Library
 target_link_libraries(h6a PRIVATE Qt6::Core)
