@@ -24,4 +24,6 @@ add_executable(h6a
  )
 
 # Link Qt Core Library
+# Additionally I did have to set windows environment variable C:\Qt\6.12.1\msvc2022_64\bin to Path.
+# Path was needed to find Qt6Cored.dll which is qt debug dll.
 target_link_libraries(h6a PRIVATE Qt6::Core)
