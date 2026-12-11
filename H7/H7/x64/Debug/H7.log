@@ -1,0 +1,8 @@
+﻿   Qt/MSBuild: 3.5.0.0
+   Qt: 6.12.1
+  uic H7.ui
+  H7.cpp
+  main.cpp
+  qrc_H7.cpp
+  moc_H7.cpp
+  H7.vcxproj -> C:\Users\keina\source\repos\olio-ohjelmointi\H7\x64\Debug\H7.exe
